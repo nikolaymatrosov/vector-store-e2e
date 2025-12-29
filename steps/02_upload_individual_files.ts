@@ -68,6 +68,21 @@ export async function uploadIndividualFiles(
       maxRetries: 120,
       pollIntervalMs: 1000,
     });
+    
+    // Built-in polling method doen't work due to race condition on server side
+    // relsoving in 404 not found errors
+    /*
+    const storedFile = await client.vectorStores.files.createAndPoll(vectorStoreId, {
+      file_id: uploadedFile.id,
+      chunking_strategy: {
+        type: "static",
+        static: {
+          max_chunk_size_tokens: 800,
+          chunk_overlap_tokens: 400,
+        },
+      },
+    });
+    */ 
 
     console.log(`  ✓ Added to vector store (status: ${storedFile.status})`);
 
