@@ -1,0 +1,8 @@
+# Environment variables (contains sensitive credentials)
+.env
+
+# Test outputs
+*.log
+test-results/
+dist
+node_modules

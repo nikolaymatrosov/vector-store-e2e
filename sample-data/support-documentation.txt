@@ -1,0 +1,23 @@
+Technical Support Documentation
+
+Getting Started:
+1. Unpack your device and all accessories from the box
+2. Charge fully before first use (approximately 3 hours for complete charge)
+3. Download the companion app from your device's app store (iOS or Android)
+4. Create an account and follow in-app setup instructions
+5. Register your device for warranty coverage at our website
+
+Contact Support:
+- Email: support@example.com (Response within 24 hours)
+- Phone: 1-800-SUPPORT (Mon-Fri 9AM-5PM EST)
+- Live Chat: Available 24/7 on our website
+- Support Portal: https://support.example.com
+
+Common Solutions:
+- Reset to factory settings: Hold power + volume down for 10 seconds, then confirm reset
+- Update firmware: Check for updates in Settings > System > Updates (recommended monthly)
+- Backup data: Use cloud sync feature or export to external storage before major updates
+- Safe mode: Hold volume up during boot to troubleshoot app issues
+
+Warranty Information:
+All devices come with a 2-year limited warranty. Register within 30 days of purchase to activate extended warranty benefits. Accidental damage protection available for purchase separately.

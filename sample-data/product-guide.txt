@@ -1,0 +1,23 @@
+Product Guide - Technical Specifications
+
+Our flagship product includes the following features:
+- Warranty: 2-year manufacturer warranty covering defects in materials and workmanship
+- Dimensions: 15" x 10" x 5" (38cm x 25cm x 13cm)
+- Weight: 2.5 lbs (1.13 kg)
+- Power: 110-240V AC adapter included, 50-60Hz compatible
+- Connectivity: WiFi 6 (802.11ax), Bluetooth 5.2, USB-C with USB 3.2 Gen 2
+- Battery: 5000mAh lithium-ion, up to 12 hours operation
+- Operating Temperature: 32°F to 95°F (0°C to 35°C)
+
+Technical Specifications:
+- Processor: Quad-core 2.4GHz
+- Memory: 8GB RAM
+- Storage: 256GB SSD (expandable via microSD up to 1TB)
+- Display: 10.1" Full HD (1920x1080) IPS touchscreen
+- Camera: 8MP rear, 5MP front
+
+Troubleshooting Common Issues:
+1. Device won't turn on: Check power connection and battery charge. Try holding power button for 15 seconds.
+2. Connection problems: Reset network settings in the device menu under Settings > Network > Reset.
+3. Performance issues: Clear cache and restart the device. Go to Settings > Storage > Clear Cache.
+4. Battery drains quickly: Check for background apps. Disable unused connectivity features.

@@ -1,0 +1,21 @@
+{
+  "name": "vector-store-e2e",
+  "version": "1.0.0",
+  "description": "",
+  "license": "MIT",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "ts-node vector-store-e2e.ts",
+    "build": "tsc"
+  },
+  "dependencies": {
+    "openai": "6.15.0"
+  },
+  "devDependencies": {
+    "dotenv": "^17.2.3",
+    "ts-node": "^10.9.2"
+  }
+}
