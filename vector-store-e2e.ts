@@ -79,7 +79,13 @@ async function runE2E(): Promise<void> {
     await listVectorStoreFiles(client, vectorStoreId);
 
     // ========== STEP 6: Cleanup Resources ==========
-    await cleanupResources(client, vectorStoreId, uploadedFileIds);
+    if (process.env.SKIP_CLEANUP !== 'true') {
+      await cleanupResources(client, vectorStoreId, uploadedFileIds);
+    } else {
+      console.log('\n⏭️  Skipping cleanup (SKIP_CLEANUP=true)');
+      console.log(`Vector Store ID: ${vectorStoreId}`);
+      console.log(`Uploaded File IDs: ${uploadedFileIds.join(', ')}`);
+    }
 
     // ========== SUCCESS ==========
     printStepHeader("✅ E2E Test Completed Successfully!");
@@ -89,7 +95,7 @@ async function runE2E(): Promise<void> {
       `Batch uploaded 2 files with custom chunking`,
       "Performed 5 different search tests",
       "Listed all files with metadata",
-      "Cleaned up all resources"
+      process.env.SKIP_CLEANUP === 'true' ? "Skipped cleanup (SKIP_CLEANUP=true)" : "Cleaned up all resources"
     ]);
   } catch (error: any) {
     console.error("\n");

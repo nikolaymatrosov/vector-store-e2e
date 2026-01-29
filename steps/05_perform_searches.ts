@@ -27,9 +27,9 @@ export async function performSemanticSearches(
     console.log(`    File: ${result.filename}`);
     console.log(`    Score: ${result.score.toFixed(4)}`);
     const content = result.content[0]?.text || "";
-    const preview =
-      content.length > 100 ? content.substring(0, 100) + "..." : content;
-    console.log(`    Content: ${preview}`);
+    // const preview =
+      // content.length > 100 ? content.substring(0, 100) + "..." : content;
+    console.log(`    Content: ${JSON.stringify(content)}`);
   });
   console.log();
 

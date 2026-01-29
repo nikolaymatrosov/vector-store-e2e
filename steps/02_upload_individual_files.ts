@@ -32,8 +32,8 @@ export async function uploadIndividualFiles(
 
   for (const { name, category, priority } of individualFiles) {
     const filePath = path.join(__dirname, "..", "sample-data", name);
-    const fileStream = fs.createReadStream(filePath);
-    const file = new File([fileStream as any], name, { type: "text/plain" });
+    const fileBuffer = fs.readFileSync(filePath);
+    const file = new File([fileBuffer as any], name, { type: "text/plain" });
 
     printSummary(`Uploading ${name}...`, [
       { key: "Category", value: category },
